@@ -87,13 +87,61 @@ This DELETE route allows you to remove an existing record from the database, we 
 
 ##### Fetch All Categories
 
+`
+Sample Request: 
+GET {{environment}}/api/categories
+`
+
+This GET route is used to retrieve a list of all the categories that are stored in our database.
+
 ##### Fetch Category By ID
+
+`Sample Request:
+GET {{environment}}/api/categories/:id
+`
+
+This GET route allows you to retrieve a give category record by its given ID.
 
 ##### Create New Category
 
+`
+Sample Request: 
+POST {{environment}}/api/categories
+`
+<br>
+`
+Body:
+{
+"category_name": "Sample Category"
+}
+`
+
+This POST route, allows a user to generate a new category entry in the database by supplying a "category_name".
+
 ##### Update Existing Category
 
+`
+Sample Request:
+PUT {{environment}}/api/categories/:id
+`
+<br>
+`
+Body:
+{
+"category_name": "Sample Category2"
+}
+`
+
+This PUT route allows a user to update an existing category entry by retrieving the given category by its ID and then updating that category with the new category name passed as part of the request body.
+
 ##### Remove Existing Category
+
+`
+Sample Request: 
+DELETE {{environment}}/api/categories/:id
+`
+
+This DELETE route allows a user to remove an existing category by its ID. 
 
 ***
 
@@ -103,12 +151,62 @@ This DELETE route allows you to remove an existing record from the database, we 
 
 ##### Fetch All Tags
 
+`
+Sample Request:
+GET {{environment}}/api/tags
+`
+
+This GET route allows a user to retrieve all the tags that are currently stored in the database.
+
 ##### Fetch Tag By ID
+
+`
+Sample Request:
+GET {{environment}}/api/tags/:id
+`
+
+This GET route allows a user to retrieve a given tag by its ID.
 
 ##### Create New Tag
 
+`
+Sample Request:
+POST {{environment}}/api/tags`
+<br>
+
+`
+Body:
+{
+    "tag_name": "Retro"
+}
+`
+
+This post route allows a user to create a new tag entry by passing a "tag_name" value as part of the request body.
+
 ##### Update Existing Tag
 
+`
+Sample Request:
+PUT {{environment}}/api/tags/:id
+`
+<br>
+`
+Body:
+{
+    "tag_name": "Retro Music"
+}
+`
+
+This PUT route allows a user to update an existing tag by identifying the given record with its ID and then updating said record with the "tag_name" supplied as part of the request body.
+
 ##### Remove Existing Tag
+
+`
+Sample Request:
+DELETE {{environment}}/api/tags/:id
+`
+
+This DELETE route allows a user to delete a given tag by its given ID.
+
 
 ***
